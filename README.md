@@ -4,11 +4,14 @@ All-in-one Termux package installer script by CyberAmca.
 
 Installation & Run
 
-pkg update -y && pkg install -y git
+1.   pkg update -y && pkg install -y git
 git clone https://github.com/cyberciamca/CaTool.git
-cd CaTool
-chmod +x catool.sh
-./catool.sh
+
+2.  cd CaTool
+
+3.  chmod +x catool.sh
+
+4.  ./catool.sh
 
 Notes
 Termux does not have native Linux sudo; use tsu (for rooted devices) or proot-distro.
