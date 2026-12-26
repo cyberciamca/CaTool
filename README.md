@@ -10,7 +10,8 @@ git clone [https://github.com/cyberciamca/CaTool.git](https://github.com/cyberci
 cd CaTool
 chmod +x catool.sh
 ./catool.sh
+```
 
-Notes
+## Notes
 Termux does not have native Linux sudo; use tsu (for rooted devices) or proot-distro.
 Type Y when prompted ([Y/N]) to install all packages.
